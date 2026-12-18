@@ -209,6 +209,18 @@ AI development tools were used during project planning, implementation, debuggin
 
 This section should be updated with the actual Code0 activities completed before final submission.
 
+### Activity 1: Project Architecture Review
+
+CodeZero inspected the React frontend, Express backend, MongoDB models, API communication, and JWT authentication in the placement tracker project. The architecture review covered client-server communication via Axios, database schema design for User and Application models, Express route and controller structure, and token-based route protection. All findings were reviewed independently before being accepted.
+
+### Activity 2: Authentication and Security Review
+
+CodeZero inspected user registration validation, bcrypt password hashing, login verification, JWT token generation and expiration, protected route middleware, and safe API responses. The review identified areas for improvement in the authentication implementation. I independently reviewed all findings and corrected inaccurate suggestions.
+
+### Activity 3: Application CRUD and Ownership Review
+
+CodeZero inspected application creation, retrieval, updating, deletion, user ownership enforcement, input validation, and error handling in the Express backend and client service layer. The review verified that CRUD workflows were correctly implemented with proper user ownership checks and input validation. I independently reviewed the findings and verified the main CRUD workflows through testing.
+
 ## 9. Code0 Development Activities
 
 Document 3–5 genuine Code0 activities here, including:
